@@ -6,9 +6,9 @@ Sammel-Repository für das Fach. Jedes Projekt liegt in einem eigenen Ordner.
 
 | Projekt | Ordner | Team |
 |---|---|---|
-| Python-Protokoll-Projekt (CPP, Chat) | [Python-Protokoll-Projekt/Chat/](Python-Protokoll-Projekt/Chat/README.md) | Harris Khan, Elmaz Rexhepi |
+| Python-Protokoll-Projekt (CPP) | [Python-Protokoll-Projekt/CPP/](Python-Protokoll-Projekt/CPP/README.md) | Harris Khan, Elmaz Rexhepi |
 
-➡️ **Zum Projekt: [Python-Protokoll-Projekt/Chat/README.md](Python-Protokoll-Projekt/Chat/README.md)**
+➡️ **Zum Projekt: [Python-Protokoll-Projekt/CPP/README.md](Python-Protokoll-Projekt/CPP/README.md)**
 
 Die Aufgabenstellung liegt unter
 [Python-Protokoll-Projekt/Aufgabe/](Python-Protokoll-Projekt/Aufgabe/python-protokoll-projekt.pdf).
@@ -19,7 +19,7 @@ Die Aufgabenstellung liegt unter
 
 ```bash
 git clone https://github.com/hkh-teko/3.SEM-Netzwerktechnik-Cloud-services.git
-cd 3.SEM-Netzwerktechnik-Cloud-services/Python-Protokoll-Projekt/Chat
+cd 3.SEM-Netzwerktechnik-Cloud-services/Python-Protokoll-Projekt/CPP
 ```
 
 **Variante 2: nur den Projektordner auschecken**
@@ -27,8 +27,8 @@ cd 3.SEM-Netzwerktechnik-Cloud-services/Python-Protokoll-Projekt/Chat
 ```bash
 git clone --filter=blob:none --sparse https://github.com/hkh-teko/3.SEM-Netzwerktechnik-Cloud-services.git
 cd 3.SEM-Netzwerktechnik-Cloud-services
-git sparse-checkout set Python-Protokoll-Projekt/Chat
-cd Python-Protokoll-Projekt/Chat
+git sparse-checkout set Python-Protokoll-Projekt/CPP
+cd Python-Protokoll-Projekt/CPP
 ```
 
-Aufruf und Tests stehen in der [Projekt-README](Python-Protokoll-Projekt/Chat/README.md).
+Aufruf und Tests stehen in der [Projekt-README](Python-Protokoll-Projekt/CPP/README.md).
