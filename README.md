@@ -6,27 +6,29 @@ Sammel-Repository für das Fach. Jedes Projekt liegt in einem eigenen Ordner.
 
 | Projekt | Ordner | Team |
 |---|---|---|
-| Python-Protokoll-Projekt ([CPP/SEMP]) | [Python-Protokoll-Projekt/](Python-Protokoll-Projekt/README.md) | Harris Khan, Elmaz Rexhepi |
+| Python-Protokoll-Projekt (CPP, Chat) | [Python-Protokoll-Projekt/Chat/](Python-Protokoll-Projekt/Chat/README.md) | [Dein Name], Elmaz [Nachname] |
 
-➡️ **Zum Projekt: [Python-Protokoll-Projekt/README.md](Python-Protokoll-Projekt/README.md)**
+➡️ **Zum Projekt: [Python-Protokoll-Projekt/Chat/README.md](Python-Protokoll-Projekt/Chat/README.md)**
+
+Die Aufgabenstellung liegt unter
+[Python-Protokoll-Projekt/Aufgabe/](Python-Protokoll-Projekt/Aufgabe/python-protokoll-projekt.pdf).
 
 ## Schnellstart
 
-**Variante 1: nur den Projektordner auschecken (empfohlen)**
+**Variante 1: ganzes Repo klonen**
+
+```bash
+git clone https://github.com/hkh-teko/3.SEM-Netzwerktechnik-Cloud-services.git
+cd 3.SEM-Netzwerktechnik-Cloud-services/Python-Protokoll-Projekt/Chat
+```
+
+**Variante 2: nur den Projektordner auschecken**
 
 ```bash
 git clone --filter=blob:none --sparse https://github.com/hkh-teko/3.SEM-Netzwerktechnik-Cloud-services.git
 cd 3.SEM-Netzwerktechnik-Cloud-services
-git sparse-checkout set Python-Protokoll-Projekt
-cd Python-Protokoll-Projekt
+git sparse-checkout set Python-Protokoll-Projekt/Chat
+cd Python-Protokoll-Projekt/Chat
 ```
 
-**Variante 2: ganzes Repo klonen**
-
-```bash
-git clone https://github.com/hkh-teko/3.SEM-Netzwerktechnik-Cloud-services.git
-cd 3.SEM-Netzwerktechnik-Cloud-services/Python-Protokoll-Projekt
-```
-
-Beide Varianten enden im Projektordner. Aufruf und Tests stehen in der
-[Projekt-README](Python-Protokoll-Projekt/README.md).
+Aufruf und Tests stehen in der [Projekt-README](Python-Protokoll-Projekt/Chat/README.md).
