@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtuelle Umgebungen
+.venv/
+venv/
+
+# Geheimnisse (Repo ist public!)
+.env
+*.key
+*.pem
+id_rsa*
+
+# IDE / Betriebssystem
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
