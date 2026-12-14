@@ -1,1 +1,2 @@
-# 3.SEM-Netzwerktechnik-Cloud-services
+# 3.Semester Netzwerktechnik, Cloud-services
+* Python Protokoll Projekt
