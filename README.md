@@ -6,7 +6,7 @@ Sammel-Repository für das Fach. Jedes Projekt liegt in einem eigenen Ordner.
 
 | Projekt | Ordner | Team |
 |---|---|---|
-| Python-Protokoll-Projekt (CPP, Chat) | [Python-Protokoll-Projekt/Chat/](Python-Protokoll-Projekt/Chat/README.md) | [Dein Name], Elmaz [Nachname] |
+| Python-Protokoll-Projekt (CPP, Chat) | [Python-Protokoll-Projekt/Chat/](Python-Protokoll-Projekt/Chat/README.md) | Harris Khan, Elmaz Rexhepi |
 
 ➡️ **Zum Projekt: [Python-Protokoll-Projekt/Chat/README.md](Python-Protokoll-Projekt/Chat/README.md)**
 
